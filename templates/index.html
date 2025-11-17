@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Forms Revision</title>
+</head>
+<body>
+    <h1>HTML Forms</h1>
+    <form action="{{url_for('receive_data')}}" method="post">
+        <label>Name</label>
+        <input type="text" name="username" placeholder="name">
+        <label>Password</label>
+        <input type="text" name="password" placeholder="password">
+        <button>OK</button>
+    </form>
+</body>
+</html>
